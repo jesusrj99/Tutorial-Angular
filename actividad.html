@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tutorial de Angular</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+      background: #f9f9f9;
+      color: #2c2c2c;
+    }
+    header {
+      background: #1f3c88; /* azul oscuro */
+      color: #fff;
+      padding: 25px 0;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2em;
+    }
+    header p {
+      margin: 5px 0 0;
+      font-size: 1.1em;
+    }
+    nav {
+      background: #2c2c2c; /* gris oscuro */
+      padding: 12px;
+      text-align: center;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    section {
+      padding: 25px;
+      background: #fff;
+      margin: 25px auto;
+      max-width: 900px;
+      border-radius: 6px;
+      border: 1px solid #ddd;
+    }
+    h2 {
+      color: #1f3c88;
+      border-bottom: 2px solid #ddd;
+      padding-bottom: 5px;
+    }
+    code, pre {
+      background: #f0f0f0;
+      padding: 4px 8px;
+      border-radius: 4px;
+      font-family: Consolas, monospace;
+      display: block;
+      margin: 10px 0;
+    }
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #1f3c88;
+      color: #fff;
+      margin-top: 30px;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Tutorial de Angular</h1>
+    <p>Actividad 2 - Frameworks de Programación</p>
+  </header>
+
+  <nav>
+    <a href="#justificacion">Justificación</a>
+    <a href="#instalacion">Instalación</a>
+    <a href="#primeros-pasos">Primeros pasos</a>
+    <a href="#utilizacion">Utilización</a>
+    <a href="#funcionamiento">Funcionamiento</a>
+    <a href="#conclusiones">Conclusiones</a>
+  </nav>
+
+  <section id="justificacion">
+    <h2>1. Justificación del framework</h2>
+    <p>Angular es un framework de desarrollo front-end creado por Google...</p>
+    <ul>
+      <li>¿Para qué sirve? Construcción de aplicaciones web dinámicas.</li>
+      <li>Aplicaciones: SPA, dashboards, apps empresariales.</li>
+      <li>Lenguajes: TypeScript, HTML, CSS.</li>
+      <li>Prerrequisitos: Node.js, npm, conocimientos básicos de JS.</li>
+    </ul>
+  </section>
+
+  <section id="instalacion">
+    <h2>2. Instalación</h2>
+    <p>Para instalar Angular se necesita Node.js y el CLI de Angular.</p>
+    <pre><code>npm install -g @angular/cli</code></pre>
+    <p>Verificar versiones con <code>node -v</code> y <code>npm -v</code>.</p>
+  </section>
+
+  <section id="primeros-pasos">
+    <h2>3. Primeros pasos</h2>
+    <p>Creación de un proyecto "Hola Mundo":</p>
+    <pre><code>ng new hola-mundo
+cd hola-mundo
+ng serve</code></pre>
+    <p>Editar <code>app.component.html</code> para mostrar:</p>
+    <pre><code>&lt;h1&gt;¡Hola Mundo desde Angular!&lt;/h1&gt;</code></pre>
+  </section>
+
+  <section id="utilizacion">
+    <h2>4. Utilización del framework</h2>
+    <p>Angular organiza la aplicación en módulos y componentes...</p>
+    <p>Visualización: abrir <code>http://localhost:4200</code> tras ejecutar <code>ng serve</code>.</p>
+  </section>
+
+  <section id="funcionamiento">
+    <h2>5. Funcionamiento del framework</h2>
+    <ul>
+      <li>Actúa sobre componentes (HTML, CSS, TS).</li>
+      <li>Archivos principales: <code>app.component.ts</code>, <code>app.component.html</code>, <code>app.component.css</code>.</li>
+      <li>Los módulos gestionan la importación y referencia de componentes.</li>
+    </ul>
+  </section>
+
+  <section id="conclusiones">
+    <h2>6. Conclusiones</h2>
+    <p>Angular es un framework robusto y escalable, ideal para aplicaciones SPA...</p>
+    <p>Con este tutorial se logra instalar, configurar y crear la primera aplicación básica.</p>
+  </section>
+
+  <footer>
+    <p>© 2025 Tutorial de Angular - Actividad 2</p>
+  </footer>
+</body>
+</html>
